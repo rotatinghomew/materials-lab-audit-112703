@@ -1,0 +1,10 @@
+{
+  "source": "station",
+  "record": "S31",
+  "tenant": "tenant-a",
+  "observed": 18,
+  "local": "front-5",
+  "anchor": "job-18",
+  "action": "authorize",
+  "public_key": "station.pub"
+}

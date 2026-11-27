@@ -1,0 +1,19 @@
+[
+  {
+    "case": "C77",
+    "tenant": "tenant-a",
+    "requested_by": "u22",
+    "anchors": [
+      "job-17"
+    ]
+  },
+  {
+    "case": "C78",
+    "tenant": "tenant-a",
+    "requested_by": "u22",
+    "anchors": [
+      "job-17",
+      "job-18"
+    ]
+  }
+]

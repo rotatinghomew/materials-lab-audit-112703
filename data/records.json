@@ -1,0 +1,65 @@
+[
+  {
+    "source": "id-a",
+    "record": "A11",
+    "tenant": "tenant-a",
+    "observed": 2,
+    "local": "old-P22",
+    "anchor": "auth-7",
+    "action": "authenticate"
+  },
+  {
+    "source": "id-b",
+    "record": "B01",
+    "tenant": "tenant-b",
+    "observed": 5,
+    "local": "old-P22",
+    "anchor": "auth-5",
+    "action": "authenticate"
+  },
+  {
+    "source": "reserve",
+    "record": "R18",
+    "tenant": "tenant-a",
+    "observed": 8,
+    "local": "front-5",
+    "anchor": "auth-7",
+    "action": "session"
+  },
+  {
+    "source": "station",
+    "record": "S28",
+    "tenant": "tenant-a",
+    "observed": 14,
+    "local": "front-5",
+    "anchor": "job-17",
+    "action": "authorize"
+  },
+  {
+    "source": "station",
+    "record": "S31",
+    "tenant": "tenant-a",
+    "observed": 18,
+    "local": "front-5",
+    "anchor": "job-18",
+    "action": "authorize"
+  },
+  {
+    "source": "reserve",
+    "record": "R20",
+    "tenant": "tenant-b",
+    "observed": 18,
+    "local": "front-5",
+    "anchor": "auth-5",
+    "action": "session"
+  },
+  {
+    "source": "station",
+    "record": "S41",
+    "tenant": "tenant-a",
+    "observed": 15,
+    "local": "front-5",
+    "anchor": "job-17",
+    "action": "qualification"
+  }
+]

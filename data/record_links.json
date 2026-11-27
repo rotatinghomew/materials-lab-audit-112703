@@ -1,0 +1,42 @@
+[
+  {
+    "source": "reserve",
+    "link": "rl-17",
+    "tenant": "tenant-a",
+    "observed": 11,
+    "from_kind": "session",
+    "from_id": "R18",
+    "to_kind": "station_job",
+    "to_id": "job-17"
+  },
+  {
+    "source": "station",
+    "link": "sl-31",
+    "tenant": "tenant-a",
+    "observed": 18,
+    "from_kind": "station_job",
+    "from_id": "job-18",
+    "to_kind": "claimed_session",
+    "to_id": null
+  },
+  {
+    "source": "station",
+    "link": "sl-41",
+    "tenant": "tenant-a",
+    "observed": 15,
+    "from_kind": "qualification_record",
+    "from_id": "S41",
+    "to_kind": "station_job",
+    "to_id": "job-17"
+  },
+  {
+    "source": "reserve",
+    "link": "rl-5",
+    "tenant": "tenant-b",
+    "observed": 19,
+    "from_kind": "session",
+    "from_id": "R20",
+    "to_kind": "station_job",
+    "to_id": "job-21"
+  }
+]

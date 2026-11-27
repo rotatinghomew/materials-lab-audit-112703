@@ -1,0 +1,22 @@
+[
+  {
+    "id": "u22",
+    "tenant": "tenant-a",
+    "role": "申请人"
+  },
+  {
+    "id": "u27",
+    "tenant": "tenant-b",
+    "role": "申请人"
+  },
+  {
+    "id": "u90",
+    "tenant": "tenant-a",
+    "role": "合规"
+  },
+  {
+    "id": "u91",
+    "tenant": "joint",
+    "role": "复核"
+  }
+]

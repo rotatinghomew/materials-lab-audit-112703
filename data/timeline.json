@@ -1,0 +1,86 @@
+[
+  {
+    "at": 20,
+    "kind": "接收",
+    "ref": "records",
+    "facts": {
+      "ids": [
+        "A11",
+        "B01",
+        "R18",
+        "S28",
+        "S31",
+        "R20"
+      ]
+    }
+  },
+  {
+    "at": 24,
+    "kind": "保全批准",
+    "ref": "C77",
+    "facts": {
+      "approver": "u90",
+      "records": [
+        "A11",
+        "R18",
+        "S28"
+      ]
+    }
+  },
+  {
+    "at": 29,
+    "kind": "保全批准",
+    "ref": "C78",
+    "facts": {
+      "approver": "u90",
+      "records": [
+        "R18",
+        "S28",
+        "S31",
+        "S41"
+      ]
+    }
+  },
+  {
+    "at": 32,
+    "kind": "普通关联到期",
+    "ref": "tenant-a",
+    "facts": {}
+  },
+  {
+    "at": 34,
+    "kind": "迟到补交",
+    "ref": "S41",
+    "facts": {}
+  },
+  {
+    "at": 37,
+    "kind": "人员更正",
+    "ref": "C77",
+    "facts": {
+      "old": "old-P22",
+      "new": "P24",
+      "source": "id-a"
+    }
+  },
+  {
+    "at": 41,
+    "kind": "更正复核",
+    "ref": "C77",
+    "facts": {
+      "actor": "u91"
+    }
+  },
+  {
+    "at": 45,
+    "kind": "解除保全",
+    "ref": "C77",
+    "facts": {}
+  },
+  {
+    "at": 56,
+    "kind": "解除保全",
+    "ref": "C78",
+    "facts": {}
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "source": "id-b",
+  "record": "B01",
+  "tenant": "tenant-b",
+  "observed": 5,
+  "local": "old-P22",
+  "anchor": "auth-5",
+  "action": "authenticate",
+  "public_key": "id-b.pub"
+}

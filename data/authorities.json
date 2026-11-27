@@ -1,0 +1,34 @@
+[
+  {
+    "id": "id-a",
+    "tenant": "tenant-a",
+    "kinds": [
+      "authenticate",
+      "membership"
+    ]
+  },
+  {
+    "id": "reserve",
+    "tenant": "joint",
+    "kinds": [
+      "session",
+      "access"
+    ]
+  },
+  {
+    "id": "station",
+    "tenant": "joint",
+    "kinds": [
+      "access",
+      "qualification"
+    ]
+  },
+  {
+    "id": "id-b",
+    "tenant": "tenant-b",
+    "kinds": [
+      "authenticate",
+      "membership"
+    ]
+  }
+]

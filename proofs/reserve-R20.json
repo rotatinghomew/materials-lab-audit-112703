@@ -1,0 +1,10 @@
+{
+  "source": "reserve",
+  "record": "R20",
+  "tenant": "tenant-b",
+  "observed": 18,
+  "local": "front-5",
+  "anchor": "auth-5",
+  "action": "session",
+  "public_key": "reserve.pub"
+}
